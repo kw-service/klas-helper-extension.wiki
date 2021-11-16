@@ -4,7 +4,7 @@
 
 ![](https://i.imgur.com/pzq4Tc8.png)
 
-1. 우측 상단의 Tempermonkey 아이콘을 우클릭 후, 대시보드에 들어갑니다.
+1. 우측 상단의 Tempermonkey 아이콘을 클릭 후, 대시보드에 들어갑니다.
 
 ![](https://i.imgur.com/Y4NAEf2.png)
 
