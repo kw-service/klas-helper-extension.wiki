@@ -9,3 +9,5 @@
 ![](https://i.imgur.com/Y4NAEf2.png)
 
 2. KLAS Helper 유저스크립트 옆의 휴지통 버튼을 눌러 삭제합니다.
+
+3. 이후 `KLAS` 페이지를 새로고침하면 정상적으로 `KLAS Helper Extension`이 적용됩니다.
